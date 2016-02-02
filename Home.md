@@ -26,6 +26,7 @@
  2. Clone the repo to the the folder we just created
 
     ``` cd ~/src ```
+
     ``` git clone --recurse-submoules https://github.com/sil-student-projects/web-scriptureforge.git ```
 
  3. Install the project
