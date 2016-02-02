@@ -1,7 +1,3 @@
-
-# Welcome to the SBU web-scriptureforge wiki!
-The content below will walk you through getting started with our project
-******
 # Project setup 
 
 ### Setup OS
