@@ -1,39 +1,40 @@
 # Project setup 
 
 ### Setup OS
-  Install *[Mint](http://www.linuxmint.com/download.php)* or *[Ubuntu](http://www.ubuntu.com/download)*
-  Update system and install software-properties-common
+   1. Install *[Mint](http://www.linuxmint.com/download.php)* or *[Ubuntu](http://www.ubuntu.com/download)*
+   2. Update system and install software-properties-common
 
-```sudo apt-get update && sudo apt-get install software-properties-common```
- Once the package is installed add the Ansible PPA
+   ```sudo apt-get update && sudo apt-get install software-properties-common```
 
- ``` sudo apt-add-repository ppa:ansible/ansible ```
+   3. Once the package is installed add the Ansible PPA
 
-  Update the system again and install *Ansible*
- ``` sudo apt-get update && sudo apt-get install ansible ```
+   ``` sudo apt-add-repository ppa:ansible/ansible ```
 
-  Install *git*
+   4. Update the system again and install *Ansible*
 
- ``` sudo apt-get install git ```
+   ``` sudo apt-get update && sudo apt-get install ansible ```
+
+   5. Install git
+
+   ``` sudo apt-get install git ```
  
 ### Repo setup
- Create a folder for our repo
+ 1. Create a folder for our repo
 
-``` mkdir ~/src ```
+    ``` mkdir ~/src ```
 
-  Clone the repo to the the folder we just created
+ 2. Clone the repo to the the folder we just created
 
+    ``` cd ~/src ```
+    ``` git clone --recurse-submoules https://github.com/sil-student-projects/web-scriptureforge.git ```
 
-``` cd ~/src ```
-``` git clone --recurse-submoules https://github.com/sil-student-projects/web-scriptureforge.git ```
+ 3. Install the project
 
-   Install the project
+    ```cd ~/src/web-scriptureforge/deploy ```
 
-```cd ~/src/web-scriptureforge/deploy ```
+    ```ansible-playbook -i hosts playbook_mint.yml --limit localhost -K ```
 
-```ansible-playbook -i hosts playbook_mint.yml --limit localhost -K ```
-
-> To see a complete setup guide go the [README_DEVELOPERS](README_DEVELOPERS.md)
+ > To see a complete setup guide go the [README_DEVELOPERS](README_DEVELOPERS.md)
 
 ### Test it out 
  - Open up your favorite browser and go to [scriptureforge.local](scriptureforge.local)
@@ -42,56 +43,59 @@
 ### Install rapuma 
 > Soon rapuma will be installed with the projects ansible installer but for now it is needs to be done manually
 
- 1.  Install the SIL [repo](http://packages.sil.org/sil-repository.deb) 
- 2.  Install the dependencies 
-  update the system
+ - Install the SIL [repo](http://packages.sil.org/sil-repository.deb) 
+ - Install the dependencies 
+   1. update the system
+   
+      ``` sudo apt-get udpate && sudo apt-get upgrade```
 
-  ``` sudo apt-get udpate && sudo apt-get upgrade```
+   2. Install some basic packages
 
- Install some basic packages
+      ```sudo apt-get install python-configobj python-argparse python-pypdf pdftk librsvg2-bin ```
 
-  ```sudo apt-get install python-configobj python-argparse python-pypdf pdftk librsvg2-bin ```
+   3. Install mercurial
 
-  Install mercurial
+      ``` sudo apt-get install mercurial ```
 
-  ``` sudo apt-get install mercurial ```
+   4. Clone the palaso packages
 
-  Clone the palaso packages
+      ```hg clone http://hg.palaso.org/palaso-python ~/Projects/palaso-python```
 
-  ```hg clone http://hg.palaso.org/palaso-python ~/Projects/palaso-python```
+   5. Install the palaso packages
 
-   Install the palaso packages
+      ``` cd ~/Projects/palaso-python```
+      ```./setup.py --nokmn build```
+      ``` sudo ./setup.py --nokmn install ``` 
 
-  ``` cd ~/Projects/palaso-python```
-  ```./setup.py --nokmn build```
-  ``` sudo ./setup.py --nokmn install ``` 
+   6. The follow is required for advanced CLI operation
 
-  The follow is required for advanced CLI operation
-  ```sudo apt-get install evince meld libfont-ttf-scripts-perl libteckit-perl teckit ```
+      ```sudo apt-get install evince meld libfont-ttf-scripts-perl libteckit-perl teckit ```
 
 
- 3. Clone the rapuma repo
-	Make a place for it
+ - Clone the rapuma repo
+    1. Make a place for it
+       
+       ``` mkdir ~/Projects```
 
-	``` mkdir ~/Projects```
+    2. Navigate to the Projects folder
 
-	Navigate to the Projects folder
+       ``` cd ~/Projects```
 
-	``` cd ~/Projects```
+    3. Clone the repo
 
-	Clone the repo
+       ```git clone https://github.com/sillsdev/rapuma.git```
 
-	```git clone https://github.com/sillsdev/rapuma.git```
+    4. Change to Dennis' personal branch
 
-        Change to Dennis' personal branch
+       ``` git checkout origin/personal/dennis ```
 
-	``` git checkout origin/personal/dennis ```
+    5. Build the project
 
-	Build the project
+       `./setup.py build`
 
-	`./setup.py build`
+    6. Install the project 
 
-	Install the project `sudo ./setup.py install`
+       `sudo ./setup.py install`
 
 ---------
 # IDE
