@@ -113,4 +113,8 @@
 
 --------
 # Development
+ > In this part we will walk through loading comments from the client side through the api.
+
+ - Let start in typeset.html
+
 --------
