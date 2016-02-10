@@ -116,6 +116,21 @@
  > In this part we will walk through loading comments from the client side through the api.
 
  - Let start in typeset.html
+
 [[https://github.com/sil-student-projects/web-scriptureforge/blob/master-sbu/docs/wiki/step%201.png|alt=typeset.html]]
+
+[[https://github.com/sil-student-projects/web-scriptureforge/blob/master-sbu/docs/wiki/step%202.png|alt=typeset.js]]
+
+[[https://github.com/sil-student-projects/web-scriptureforge/blob/master-sbu/docs/wiki/step%203.png|alt=typeset.js]]
+
+[[https://github.com/sil-student-projects/web-scriptureforge/blob/master-sbu/docs/wiki/step%204.png|alt=service]]
+
+[[https://github.com/sil-student-projects/web-scriptureforge/blob/master-sbu/docs/wiki/step%205.png|alt=RightsHelper]]
+
+[[https://github.com/sil-student-projects/web-scriptureforge/blob/master-sbu/docs/wiki/step%206.png|alt=sf.php]]
+
+[[https://github.com/sil-student-projects/web-scriptureforge/blob/master-sbu/docs/wiki/step%207.png|alt=dto]]
+
+[[https://github.com/sil-student-projects/web-scriptureforge/blob/master-sbu/docs/wiki/step%208.png|alt=get comments]]
 
 --------
