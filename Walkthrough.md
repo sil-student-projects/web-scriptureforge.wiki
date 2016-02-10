@@ -116,5 +116,6 @@
  > In this part we will walk through loading comments from the client side through the api.
 
  - Let start in typeset.html
+[[https://github.com/sil-student-projects/web-scriptureforge/blob/master-sbu/docs/wiki/step%201.png|alt=typeset.html]]
 
 --------
