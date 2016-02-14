@@ -1,5 +1,3 @@
-# IDE
-
 - Install your favorite IDE
  > For this guide we are going to use phpStorm
 
